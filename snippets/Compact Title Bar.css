@@ -209,6 +209,8 @@
     /* channels and roles menu (commenting out temporarily since it doesnt look like its needed anymore) */
     /* section.header_xTP3zy div.toolbar_ybUK7Z, */
     section.title_z_gUBg div.toolbar_ybUK7Z,
+    /*channel label */
+    section.title_z_gUBg span.label_GxzgQj,
     /* channel description */
     section.title_z_gUBg div.topic_pVbL3l,
     /* shop categories */
@@ -267,12 +269,6 @@
     /* fixes extra gap of group dm button on friends page */
     .toolbar_ybUK7Z .inviteToolbar_zrUwGA {
         padding-right: 0px;
-    }
-
-    /* fixes weird padding issue when searching for an app */
-    .sideFilterContainer_efZcjx {
-        position: fixed;
-        top: 57px;
     }
 
     /* allows back button on discover pages to be clickable */
