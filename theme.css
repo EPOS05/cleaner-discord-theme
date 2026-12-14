@@ -1,7 +1,7 @@
 /**
  * @name Cleaner Discord Theme
  * @author EPOS05
- * @version 26.12.11+2243
+ * @version 26.12.14+1300
  * @description A Discord theme to make the desktop UI look way cleaner - Made possible by many developers credited inline
  * @source https://github.com/EPOS05/cleaner-discord-theme
  * @website https://github.com/EPOS05/cleaner-discord-theme
@@ -2879,7 +2879,6 @@ a:has([aria-label="Help"]) {
 	overflow: hidden !important;
 	contain: unset !important;
 	z-index: 1000 !important;
-	--settingsiconsadditionalsize: var(--use-settingsicons, 0) * (var(--settingsicons-size, 0px) + var(--settingsicons-gap, 0px));
 }
 #app-mount .BA__layerContainer ~ .BA__layerContainer > .layer_Fd0FEH {
 	position: unset !important;
